@@ -48,7 +48,7 @@ SardineTail **don't requires list(csv) file**, most of those values are provided
 
 And remainings key's value should be represented by directory, files names and optional json file. 
 
-A valid SardinTail's Packages (.stp) must contain at least one of fcategory directories.
+A valid SardinTail's Packages (.stp) must contain at least one of `category directories`.
 
 Each directory name represents `ChaListDefine.CategoryNo`, aka first line of *.csv in Sideloader's zipmod(*).
 
