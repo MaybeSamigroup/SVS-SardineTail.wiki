@@ -502,9 +502,9 @@ for example:
 | Type | Text | Text | Name | Text | Image | Text | Image | Text | Text | Text |
 | Default | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
 
-## Referencing original asset
+# Referencing original asset
 
-Basically *AB keys are fixed to `sardintail.unity3d' to redirect `AssetBundle.LoadAsset` call to package resource.
+Basically *AB keys are fixed to `sardintail.unity3d` to redirect `AssetBundle.LoadAsset` call to package resource.
 
 By assigning it to the original (ILLGAMES made) asset bundle, ColorMask or MainTex mod can be made.
 
