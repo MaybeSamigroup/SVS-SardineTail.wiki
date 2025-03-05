@@ -143,7 +143,7 @@ Reference to .png file must be following format:
 
 (Your .png file)/(path from the)/(package root)
 
-for example, if you want to share same thumbnail for a `set coordinate`, can be can be represented by below.
+for example, if you want to share same thumbnail for a `set coordinate`, can be represented by below.
 
 * package-0.0.3.stp
   * co_top
