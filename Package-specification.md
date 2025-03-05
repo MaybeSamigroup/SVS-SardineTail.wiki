@@ -2,19 +2,37 @@
 
 SardineTail supports two form of package, Release and Development.
 
-Release package is extension modified zip archive.
+Release package is extension modified zip archive and searched from every subdirectories of
 
-Development package is directories under UserData/plugin/SamabakeScramble.SardineTail/packages works as if packaged in zip archive.
+`sardines`
+
+in GameRoot.
+
+Development package is directories under 
+
+`UserData/plugin/SamabakeScramble.SardineTail/packages`
+
+and works as if packaged in zip archive.
 
 Development package is only enabled by configuration.
 
 ## Naming convention of package
 
-`packageId` part is identities of package, then if you change it, save file made in previous versions may lost compatibility.
+`packageId` part is identity of package, then if you change it, save file made in previous versions may lost compatibility.
 
 `version` part is parsed as System.Version in .net6. So see also it for detail.
 
 https://learn.microsoft.com/en-us/dotnet/fundamentals/runtime-libraries/system-version
+
+If there are multiple version of a package found, only latest one is loaded.
+
+If there are multiple, same latest version of a package like these;
+
+* sardines/sample-1.0.0.stp
+* sardines/subdir/sample-1.0.0.stp
+* UserData/plugin/SamabakeScramble.SardineTail/packages/sample-1.0.0
+
+one of but unpredictable will be loaded.
 
 ### Release (zip archived) package
 
@@ -44,25 +62,25 @@ example: sample-1.0.0
 
 Unlike hard mod or beloved Sideloader's zipmod,
 
-SardineTail **don't requires list(csv) file**, most of those values are provided as predefined defaults.
+SardineTail **does not require list(csv) file**, most of those values are provided as predefined defaults.
 
-And remainings key's value should be represented by directory, files names and optional json file. 
+And remaining values should be represented by directory, files names and optional json file. 
 
 A valid SardinTail's Packages (.stp) must contain at least one of `category directories`.
 
-Each directory name represents `ChaListDefine.CategoryNo`, aka first line of *.csv in Sideloader's zipmod(*).
+Each directory name represents `ChaListDefine.CategoryNo`, aka first line of \*.csv in Sideloader's zipmod (\*).
 
 (* And distribution number in second line is automatically set to 0 in SardineTail) 
 
 SardineTail is look in to sub directories of each categorry directory until all required (default value is not predefined) keys are assined.
 
-## Key's value representation
+## Value representation
 
-Each key's value representation is different from it's `Type` in [Category definition](#Category-directory-and-predefined-defaults) section.
+Each value representation is different from it's `Type` in [Category definition](#Category-directory-and-predefined-defaults) section.
 
 ### Name
 
-Name type (which is used in game display) in is assigned from last directory name when all requirements met.
+Name type (which is used in game display) is assigned from last directory name when all requirements met.
 
 For example, an minimal mt_face_detail category mod will be following structure.
 
@@ -70,7 +88,9 @@ For example, an minimal mt_face_detail category mod will be following structure.
 
 Name and LineMask is required key for mt_face_detail,
 
-so LineMask.png is assigned as LineMask value and as the last required key,  Name is `Your mod name`; took from the directory name 
+so LineMask.png is assigned as LineMask value and as the last required key,
+
+Name is `Your mod name`; took from the directory name 
 
 ### Text
 
@@ -117,6 +137,39 @@ for example:
 { "MainTex": "bundles/yourbundle.unity3d:yourasset" }
 ```
 
+And also, you can reference a packaged .png file via `values.json`.
+
+Reference to .png file must be following format:
+
+(Your .png file)/(path from the)/(package root)
+
+for example, if you want to share same thumbnail for a `set coordinate`, can be can be represented by below.
+
+* package-0.0.3.stp
+  * co_top
+    * my set coordinate top
+      * values.json (*1)
+      * MainTex.png
+      * ColorMaskTex.png
+      * ThumbTex.png
+  * co_bot
+    * my set coordinate bot
+      * MainTex.png
+      * ColorMaskTex.png
+      * values.json (*2)
+
+Content of *1:
+```json
+{   "MainData": "bundles/yourbundle.unity3d:top" }
+```
+Content of *2:
+```json
+{
+  "MainData": "bundles/yourbundle.unity3d:bot",
+  "MainTex:": "co_top/my set coordinate top/ThumbTex.png"
+}
+```
+
 ### Asset
 
 Asset type is assigned via `values.json`.
@@ -156,14 +209,14 @@ for example:
 
 | Key | Kind | Possess | Name | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex |
 | - | - | - | - | - | - | - | - | - | - | - |
-| Type | Text | Text | Name | Text | Text | Asset | Text | Text | Text | Image |
+| Type | Text | Text | Name | Text | Text | Asset | Text | Asset| Text | Image |
 | Default | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  |
 
 ### bo_head
 
 | Key | Kind | Possess | Name | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | ThumbAB | ThumbTex | Preset |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | Text | Text | Name | Text | Text | Asset | Text | Text | Text | Image | Text | Image | Text | Image | Text |
+| Type | Text | Text | Name | Text | Text | Asset | Text | Asset| Text | Image | Text | Image | Text | Image | Text |
 | Default | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na |  |
 
 ### bo_hair_b
