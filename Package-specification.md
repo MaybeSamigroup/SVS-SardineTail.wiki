@@ -580,7 +580,7 @@ By changing directory structure in package without conversion, save file made in
 
 # Migration between versions
 
-To migrate old save made in directory change, place a `softmig.json` at package root.
+To migrate old save made in before structure changed version, place a `softmig.json` at package root.
 
 Content of `softmig.json` should have following struction:
 
