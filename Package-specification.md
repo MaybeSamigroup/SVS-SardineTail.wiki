@@ -609,7 +609,7 @@ Content of `hardmig.json` should have following struction:
 for example:
 ```json
 {
-  100000: { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
+  "100000": { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
 }
 ```
 
