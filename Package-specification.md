@@ -580,9 +580,37 @@ By changing directory structure in package without conversion, save file made in
 
 # Migration between versions
 
-TODO
+To migrate old save made in directory change, place a `softmig.json` at package root.
+
+Content of `softmig.json` should have following struction:
+
+(package version when structure change occurs) : *(old mod id):(new mod id)
+
+for example:
+```json
+{
+  "1.0.1":
+  {
+    "co_top/mod for male1" : "co_top/males/mod for male1",
+    "co_top/mod for male2" : "co_top/males/mod for male2",
+    "co_top/mod for male3" : "co_top/males/mod for male3"
+  }
+}
+```
 
 # Migration from hard mods
 
-TODO
+To migrate old save made in hard mod environment, place a `hardmig.json` at package root.
 
+Content of `hardmig.json` should have following struction:
+
+(list id which you assigned in hard mod) : { "ModId": (corresponding mod id in package), "Version": (your package version) }
+
+for example:
+```json
+{
+  100000: { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
+}
+```
+
+Mod id in `hardmig.json` is adjusted by `softmig.json`, so you may need to write `hardmig.json` only once for your initiali package release. 
