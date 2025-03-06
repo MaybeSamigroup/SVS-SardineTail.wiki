@@ -166,7 +166,7 @@ Content of *2:
 ```json
 {
   "MainData": "bundles/yourbundle.unity3d:bot",
-  "MainTex:": "co_top/my set coordinate top/ThumbTex.png"
+  "ThumbTex:": "co_top/my set coordinate top/ThumbTex.png"
 }
 ```
 
