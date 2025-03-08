@@ -604,12 +604,16 @@ To migrate old save made in hard mod environment, place a `hardmig.json` at pack
 
 Content of `hardmig.json` should have following struction:
 
-(list id which you assigned in hard mod) : { "ModId": (corresponding mod id in package), "Version": (your package version) }
+(Category) {
+  *(list id which you assigned in hard mod) : { "ModId": (corresponding mod id in package), "Version": (your package version) }
+}
 
 for example:
 ```json
 {
-  "100000": { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
+  "mt_face_detail" {
+    "100000": { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
+  }
 }
 ```
 
