@@ -186,6 +186,91 @@ Each csv must named after category, and its first line must have complete, corre
 
 (category name).csv
 
+either double or single, quoting in csv notation is not supported, so you can't also use comma.
+
+### Referencing packaged png image from csv
+
+To reference packaged png from csv, corresponding ABKey must set to fixed value of ```sardinetail.unity3d```.
+
+For example you can write like this;
+
+```csv
+Kind,Possess,Name,MainAB,NipTex,ThumbAB,ThumbTex,Image,Attribute,Detail
+0,1,MyMod,sardinetail.unity3d,path/from/package/root/your.png,sardinetail.unity3d,path/from/package/root/yourthumb.png,0/1/2/3/4/5,0,0
+```
+
+# Referencing original asset
+
+You can reference original (or hard mod's) asset bundle from package by *AB column.
+
+If there are no corresponding asset bundle in package at initialize phase, load call for the asset will be processed normally.
+
+When referencing original asset bundle in category with ```MainManifest``` column, ```MainManifest``` value should set to same as orginal,
+
+Otherwise original item will be failed to load. 
+
+# Mod identity
+
+A mod is identified by its `packageId` which is described in [Naming convention of package](#Naming-convention-of-package) and its relative path from package root.
+
+So example mod in [Name](#Name) is identified as `sample:mt_face_detail/Your mod name`.
+
+And examples in [Text](#Text) are these;
+
+* example-package:co_top/males/mod for male1
+* example-package:co_top/males/mod for male2
+* example-package:co_top/males/mod for male3
+* example-package:co_top/females/mod for female1
+* example-package:co_top/females/mod for female2
+* example-package:co_top/females/mod for female3
+
+By changing directory structure in package without conversion, save file made in previous versions may lost compatibility.
+
+And csv notation mod is identified as `packageId:category.csv/(Name column of mod)`.
+
+So you can't have same name mod in same category within one package.
+
+# Migration between versions
+
+To migrate old save made in before structure changed version, place a `softmig.json` at package root.
+
+Content of `softmig.json` should have following struction:
+
+(package version when structure change occurs) : *(old mod id):(new mod id)
+
+for example:
+```json
+{
+  "1.0.1":
+  {
+    "co_top/mod for male1" : "co_top/males/mod for male1",
+    "co_top/mod for male2" : "co_top/males/mod for male2",
+    "co_top/mod for male3" : "co_top/males/mod for male3"
+  }
+}
+```
+
+# Migration from hard mods
+
+To migrate old save made in hard mod environment, place a `hardmig.json` at package root.
+
+Content of `hardmig.json` should have following struction:
+
+(Category) {
+  *(list id which you assigned in hard mod) : { "ModId": (corresponding mod id in package), "Version": (your package version) }
+}
+
+for example:
+```json
+{
+  "mt_face_detail" {
+    "100000": { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
+  }
+}
+```
+
+Mod id in `hardmig.json` is adjusted by `softmig.json`, so you may need to write `hardmig.json` only once for your initiali package release. 
+
 ## Category directory and predefined defaults
 
 ### bodypaint_layout
@@ -211,10 +296,10 @@ Each csv must named after category, and its first line must have complete, corre
 
 ### bo_body
 
-| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Text | Store | Asset | Store | Asset | Store | Image |
-| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  |
+| Name | - | Kind | Possess | Name | Sex | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Text | Text | Store | Asset | Store | Asset | Store | Image |
+| Default | - | 0 | 1 |  | 3 | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  |
 
 ### bo_head
 
@@ -253,24 +338,24 @@ Each csv must named after category, and its first line must have complete, corre
 
 ### co_top
 
-| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | NormalData | StateType | NotBra | NoShake | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | MainTex03AB | MainTex03 | ColorMask03AB | ColorMask03Tex | PaintMaskAB | PaintMask | NipHide | KokanHide | HalfUndress | ThumbAB | ThumbTex | Image | Attribute | Detail | Sort |
+| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | NormalData | StateType | Coordinate | NotBra | NoShake | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | MainTex03AB | MainTex03 | ColorMask03AB | ColorMask03Tex | PaintMaskAB | PaintMask | NipHide | KokanHide | HalfUndress | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text | Store | Image | Text | Text | Text | Text |
-| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/3 | 0/1/3 | 5 |
+| Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text | Store | Image | Text | Text | Text |
+| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/3 | 0/1/3 |
 
 ### co_bot
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | Coordinate | HideShorts | NoShake | SkirtType | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | MainTex03AB | MainTex03 | ColorMask03AB | ColorMask03Tex | PaintMaskAB | PaintMask | KokanHide | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Store | Image | Text | Text | Text |
-| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 0 | 1 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2 | 0/3 | 0/1/2/3 |
+| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 1 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2 | 0/3 | 0/1/2/3 |
 
 ### co_bra
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | NormalData | StateType | Coordinate | MabUV | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | PaintMaskAB | PaintMask | NipHide | KokanHide | HalfUndress | ThumbAB | ThumbTex | Image | Attribute | Detail | Sort |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text | Store | Image | Text | Text | Text | Text |
-| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 1 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/3 | 0/1/2/3 | 0 |
+| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/3 | 0/1/2/3 | 0 |
 
 ### co_shorts
 
@@ -442,7 +527,7 @@ Each csv must named after category, and its first line must have complete, corre
 
 ### mt_eye_gradation
 
-| Name | - | Kind | Possess | Name | MainAB | ColorMaskTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| Name | - | Kind | Possess | Name | ColorMaskAB | ColorMaskTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
 | Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/1/2/3/4/5 | 0 | 0 |
@@ -554,10 +639,10 @@ Each csv must named after category, and its first line must have complete, corre
 
 ### mt_ramp
 
-| Name | - | Kind | Possess | Name | MainAB | MainTexAB | MainTex | MainTex02AB | MainTex02 | MainTex03AB | MainTex03 | ColorMaskAB | ColorMaskTex | ColorMask02AB | ColorMask02Tex | LampTexAB | LampTex | ThumbAB | ThumbTex |
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Image | Store | Image |
-| Default | - | 0 | 1 |  | sardinetail.unity3d | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 |  | sardinetail.unity3d | thumb_na |
+| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainTexAB | MainTex | MainTex02AB | MainTex02 | MainTex03AB | MainTex03 | ColorMaskAB | ColorMaskTex | ColorMask02AB | ColorMask02Tex | LampTexAB | LampTex | ThumbAB | ThumbTex |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Text | Store | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Image | Store | Image |
+| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 |  | sardinetail.unity3d | thumb_na |
 
 ### mt_hairgloss
 
@@ -565,66 +650,3 @@ Each csv must named after category, and its first line must have complete, corre
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
 | Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
-# Referencing original asset
-
-Basically *AB keys are fixed to `sardintail.unity3d` to redirect `AssetBundle.LoadAsset` call to package resource.
-
-By assigning it to the original (ILLGAMES made) asset bundle, ColorMask or MainTex mod can be made.
-
-# Mod identity
-
-A mod is identified by its `packageId` which is described in [Naming convention of package](#Naming-convention-of-package) and its relative path from package root.
-
-So example mod in [Name](#Name) is identified as `sample:mt_face_detail/Your mod name`.
-
-And examples in [Text](#Text) are these;
-
-* example-package:co_top/males/mod for male1
-* example-package:co_top/males/mod for male2
-* example-package:co_top/males/mod for male3
-* example-package:co_top/females/mod for female1
-* example-package:co_top/females/mod for female2
-* example-package:co_top/females/mod for female3
-
-By changing directory structure in package without conversion, save file made in previous versions may lost compatibility.
-
-# Migration between versions
-
-To migrate old save made in before structure changed version, place a `softmig.json` at package root.
-
-Content of `softmig.json` should have following struction:
-
-(package version when structure change occurs) : *(old mod id):(new mod id)
-
-for example:
-```json
-{
-  "1.0.1":
-  {
-    "co_top/mod for male1" : "co_top/males/mod for male1",
-    "co_top/mod for male2" : "co_top/males/mod for male2",
-    "co_top/mod for male3" : "co_top/males/mod for male3"
-  }
-}
-```
-
-# Migration from hard mods
-
-To migrate old save made in hard mod environment, place a `hardmig.json` at package root.
-
-Content of `hardmig.json` should have following struction:
-
-(Category) {
-  *(list id which you assigned in hard mod) : { "ModId": (corresponding mod id in package), "Version": (your package version) }
-}
-
-for example:
-```json
-{
-  "mt_face_detail" {
-    "100000": { "ModId": "mt_face_detail/Your mod name", "Version": "1.0.0" }
-  }
-}
-```
-
-Mod id in `hardmig.json` is adjusted by `softmig.json`, so you may need to write `hardmig.json` only once for your initiali package release. 
