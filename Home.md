@@ -289,7 +289,7 @@ If you want to structured one, check ```Convert hardmod into structured form``` 
 
 Same asset bundle can't loaded twice, so generated package can't coexists with hardmod, because they shares common asset bundle; 
 
-SardineHead will try to generate valid `hardmig.json`, but if there are id conflict, only definition for first found one will be generated.
+SardineTail will try to generate valid `hardmig.json`, but if there are id conflict, only definition for first found one will be generated.
 
 Converted package may contain conflicted mod identity. In such case, adjustment by hand is required.
 
