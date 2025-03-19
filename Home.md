@@ -254,7 +254,7 @@ for example:
 
 To migrate old save made in hard mod environment, place a `hardmig.json` at package root.
 
-Content of `hardmig.json` should have following struction:
+Content of `hardmig.json` should have following structure:
 
 (Category) {
   *(list id which you assigned in hard mod) : { "ModId": (corresponding mod id in package), "Version": (your package version) }
@@ -269,7 +269,23 @@ for example:
 }
 ```
 
-Mod id in `hardmig.json` is adjusted by `softmig.json`, so you may need to write `hardmig.json` only once for your initiali package release. 
+Mod id in `hardmig.json` is adjusted by `softmig.json`, so you may need to write `hardmig.json` only once for your initial package release. 
+
+To support migration from hardmod, SardineTail provide conversion function.
+
+To use this function, check ```Enable hardmod conversion at startup``` configuration option and restart game.
+
+It will take several minutes, depend on your hardmod quantity, and when title shown up, conversion has completed.
+
+Converted packages are generated in:
+
+`UserData/plugin/SamabakeScramble.SardineTail/hardmods`
+
+Asset bundles are grouped by its minimal dependent set and packages are named after its not containing `thumbs` minimal named asset bundle.
+
+By default, packages are generated in csv notation style.
+
+If you want to structured one, check ```Convert hardmod into structured form``` in configuration.
 
 ## Category directory and predefined defaults
 
@@ -650,3 +666,205 @@ Mod id in `hardmig.json` is adjusted by `softmig.json`, so you may need to write
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
 | Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
+
+# AdvancedTopic: Texture wrap mode of png texture
+
+Texture wrap mode of packaged png images are determined by its name and path.
+
+ThumbTex.png will be wrap mode of U:Clamp, V:Clamp, W:Clamp wherever it ware.
+
+Others are determined by its first path; basically category name.
+
+Textures contained under these directories will be wrap mode of U:Repeat, V:Repeat, W:Repeat;
+
+ * bo_body
+ * bo_head
+ * co_bot
+ * co_bra
+ * co_gloves
+ * co_panst
+ * co_shoes
+ * co_shorts
+ * co_socks
+ * co_tops
+ * mt_body_detail
+ * mt_eyeshadow
+ * mt_face_detail
+ * mt_sunburn
+ * mt_pattern
+
+Others will be wrap mode of U:Clamp, V:Clamp, W:Clamp.
+
+And like ThumbTex.png, there are special names for specific wrap modes.
+
+| Name | Wrap Mode(U) | Wrap Mode(V) | Wrap Mode(W) |
+| - | - | - | - |
+| RepeatRepeatRepeat.png | Repeat | Repeat | Repeat |
+| RepeatRepeatClamp.png | Repeat | Repeat | Clamp |
+| RepeatRepeatMirror.png | Repeat | Repeat | Mirror |
+| RepeatRepeatMirrorOnce.png | Repeat | Repeat | Mirror Once |
+| RepeatClampRepeat.png | Repeat | Clamp | Repeat |
+| RepeatClampClamp.png | Repeat | Clamp | Clamp |
+| RepeatClampMirror.png | Repeat | Clamp  | Mirror |
+| RepeatClampMirrorOnce.png | Repeat | Clamp | Mirror Once |
+| RepeatMirrorRepeat.png | Repeat | Mirror | Repeat |
+| RepeatMirrorClamp.png | Repeat | Mirror | Clamp |
+| RepeatMirrorMirror.png | Repeat | Mirror | Mirror |
+| RepeatMirrorMirrorOnce.png | Repeat | Mirror | Mirror Once |
+| RepeatMirrorOnceRepeat.png | Repeat | Mirror Once | Repeat |
+| RepeatMirrorOnceClamp.png | Repeat | Mirror Once | Clamp |
+| RepeatMirrorOnceMirror.png | Repeat | Mirror Once | Mirror |
+| RepeatMirrorOnceMirrorOnce.png | Repeat | Mirror Once | Mirror Once |
+| ClampRepeatRepeat.png | Clamp | Repeat | Repeat |
+| ClampRepeatClamp.png | Clamp | Repeat | Clamp |
+| ClampRepeatMirror.png | Clamp | Repeat | Mirror |
+| ClampRepeatMirrorOnce.png | Clamp | Repeat | Mirror Once |
+| ClampClampRepeat.png | Clamp | Clamp | Repeat |
+| ClampClampClamp.png | Clamp  | Clamp | Clamp |
+| ClampClampMirror.png | Clamp | Clamp  | Mirror |
+| ClampClampMirrorOnce.png | Clamp | Clamp | Mirror Once |
+| ClampMirrorRepeat.png | Clamp | Mirror | Repeat |
+| ClampMirrorClamp.png | Clamp | Mirror | Clamp |
+| ClampMirrorMirror.png | Clamp | Mirror | Mirror |
+| ClampMirrorMirrorOnce.png | Clamp | Mirror | Mirror Once |
+| ClampMirrorOnceRepeat.png | Clamp | Mirror Once | Repeat |
+| ClampMirrorOnceClamp.png | Clamp  | Mirror Once | Clamp |
+| ClampMirrorOnceMirror.png | Clamp | Mirror Once | Mirror |
+| ClampMirrorOnceMirrorOnce.png | Clamp | Mirror Once | Mirror Once |
+| MirrorRepeatRepeat.png | Mirror | Repeat | Repeat |
+| MirrorRepeatClamp.png | Mirror | Repeat | Clamp |
+| MirrorRepeatMirror.png | Mirror | Repeat | Mirror |
+| MirrorRepeatMirrorOnce.png | Mirror | Repeat | Mirror Once |
+| MirrorClampRepeat.png | Mirror | Clamp | Repeat |
+| MirrorClampClamp.png | Mirror | Clamp | Clamp |
+| MirrorClampMirror.png | Mirror | Clamp  | Mirror |
+| MirrorClampMirrorOnce.png | Mirror | Clamp | Mirror Once |
+| MirrorMirrorRepeat.png | Mirror | Mirror | Repeat |
+| MirrorMirrorClamp.png | Mirror | Mirror | Clamp |
+| MirrorMirrorMirror.png | Mirror | Mirror | Mirror |
+| MirrorMirrorMirrorOnce.png | Mirror | Mirror | Mirror Once |
+| MirrorMirrorOnceRepeat.png | Mirror | Mirror Once | Repeat |
+| MirrorMirrorOnceClamp.png | Mirror | Mirror Once | Clamp |
+| MirrorMirrorOnceMirror.png | Mirror | Mirror Once | Mirror |
+| MirrorMirrorOnceMirrorOnce.png | Mirror | Mirror Once | Mirror Once |
+| MirrorOnceRepeatRepeat.png | Mirror Once | Repeat | Repeat |
+| MirrorOnceRepeatClamp.png | Mirror Once | Repeat | Clamp |
+| MirrorOnceRepeatMirror.png | Mirror Once | Repeat | Mirror |
+| MirrorOnceRepeatMirrorOnce.png | Mirror Once | Repeat | Mirror Once |
+| MirrorOnceClampRepeat.png | Mirror Once | Clamp | Repeat |
+| MirrorOnceClampClamp.png | Mirror Once | Clamp | Clamp |
+| MirrorOnceClampMirror.png | Mirror Once | Clamp  | Mirror |
+| MirrorOnceClampMirrorOnce.png | Mirror Once | Clamp | Mirror Once |
+| MirrorOnceMirrorRepeat.png | Mirror Once | Mirror | Repeat |
+| MirrorOnceMirrorClamp.png | Mirror Once | Mirror | Clamp |
+| MirrorOnceMirrorMirror.png | Mirror Once | Mirror | Mirror |
+| MirrorOnceMirrorMirrorOnce.png | Mirror Once | Mirror | Mirror Once |
+| MirrorOnceMirrorOnceRepeat.png | Mirror Once | Mirror Once | Repeat |
+| MirrorOnceMirrorOnceClamp.png | Mirror Once | Mirror Once | Clamp |
+| MirrorOnceMirrorOnceMirror.png | Mirror Once | Mirror Once | Mirror |
+| MirrorOnceMirrorOnceMirrorOnce.png | Mirror Once | Mirror Once | Mirror Once |
+
+Cartesian product of (Repeat,Clamp,Mirror,MirrorOnce) for each (U,V,W). (there might be typo I swear.)
+
+You can utilize these special names via assigning in values.json or csv notation.
+
+# AdvancedTopic: Texture wrap mode of png texture
+
+Texture wrap mode of packaged png images are determined by its name and path.
+
+ThumbTex.png will be wrap mode of U:Clamp, V:Clamp, W:Clamp wherever it ware.
+
+Others are determined by its first path; basically category name.
+
+Textures contained under these directories will be wrap mode of U:Repeat, V:Repeat, W:Repeat;
+
+ * bo_body
+ * bo_head
+ * co_bot
+ * co_bra
+ * co_gloves
+ * co_panst
+ * co_shoes
+ * co_shorts
+ * co_socks
+ * co_tops
+ * mt_body_detail
+ * mt_eyeshadow
+ * mt_face_detail
+ * mt_sunburn
+ * mt_pattern
+
+Others will be wrap mode of U:Clamp, V:Clamp, W:Clamp.
+
+And like ThumbTex.png, there are special names for specific wrap modes.
+
+| Name | Wrap Mode(U) | Wrap Mode(V) | Wrap Mode(W) |
+| - | - | - | - |
+| RepeatRepeatRepeat.png | Repeat | Repeat | Repeat |
+| RepeatRepeatClamp.png | Repeat | Repeat | Clamp |
+| RepeatRepeatMirror.png | Repeat | Repeat | Mirror |
+| RepeatRepeatMirrorOnce.png | Repeat | Repeat | Mirror Once |
+| RepeatClampRepeat.png | Repeat | Clamp | Repeat |
+| RepeatClampClamp.png | Repeat | Clamp | Clamp |
+| RepeatClampMirror.png | Repeat | Clamp  | Mirror |
+| RepeatClampMirrorOnce.png | Repeat | Clamp | Mirror Once |
+| RepeatMirrorRepeat.png | Repeat | Mirror | Repeat |
+| RepeatMirrorClamp.png | Repeat | Mirror | Clamp |
+| RepeatMirrorMirror.png | Repeat | Mirror | Mirror |
+| RepeatMirrorMirrorOnce.png | Repeat | Mirror | Mirror Once |
+| RepeatMirrorOnceRepeat.png | Repeat | Mirror Once | Repeat |
+| RepeatMirrorOnceClamp.png | Repeat | Mirror Once | Clamp |
+| RepeatMirrorOnceMirror.png | Repeat | Mirror Once | Mirror |
+| RepeatMirrorOnceMirrorOnce.png | Repeat | Mirror Once | Mirror Once |
+| ClampRepeatRepeat.png | Clamp | Repeat | Repeat |
+| ClampRepeatClamp.png | Clamp | Repeat | Clamp |
+| ClampRepeatMirror.png | Clamp | Repeat | Mirror |
+| ClampRepeatMirrorOnce.png | Clamp | Repeat | Mirror Once |
+| ClampClampRepeat.png | Clamp | Clamp | Repeat |
+| ClampClampClamp.png | Clamp  | Clamp | Clamp |
+| ClampClampMirror.png | Clamp | Clamp  | Mirror |
+| ClampClampMirrorOnce.png | Clamp | Clamp | Mirror Once |
+| ClampMirrorRepeat.png | Clamp | Mirror | Repeat |
+| ClampMirrorClamp.png | Clamp | Mirror | Clamp |
+| ClampMirrorMirror.png | Clamp | Mirror | Mirror |
+| ClampMirrorMirrorOnce.png | Clamp | Mirror | Mirror Once |
+| ClampMirrorOnceRepeat.png | Clamp | Mirror Once | Repeat |
+| ClampMirrorOnceClamp.png | Clamp  | Mirror Once | Clamp |
+| ClampMirrorOnceMirror.png | Clamp | Mirror Once | Mirror |
+| ClampMirrorOnceMirrorOnce.png | Clamp | Mirror Once | Mirror Once |
+| MirrorRepeatRepeat.png | Mirror | Repeat | Repeat |
+| MirrorRepeatClamp.png | Mirror | Repeat | Clamp |
+| MirrorRepeatMirror.png | Mirror | Repeat | Mirror |
+| MirrorRepeatMirrorOnce.png | Mirror | Repeat | Mirror Once |
+| MirrorClampRepeat.png | Mirror | Clamp | Repeat |
+| MirrorClampClamp.png | Mirror | Clamp | Clamp |
+| MirrorClampMirror.png | Mirror | Clamp  | Mirror |
+| MirrorClampMirrorOnce.png | Mirror | Clamp | Mirror Once |
+| MirrorMirrorRepeat.png | Mirror | Mirror | Repeat |
+| MirrorMirrorClamp.png | Mirror | Mirror | Clamp |
+| MirrorMirrorMirror.png | Mirror | Mirror | Mirror |
+| MirrorMirrorMirrorOnce.png | Mirror | Mirror | Mirror Once |
+| MirrorMirrorOnceRepeat.png | Mirror | Mirror Once | Repeat |
+| MirrorMirrorOnceClamp.png | Mirror | Mirror Once | Clamp |
+| MirrorMirrorOnceMirror.png | Mirror | Mirror Once | Mirror |
+| MirrorMirrorOnceMirrorOnce.png | Mirror | Mirror Once | Mirror Once |
+| MirrorOnceRepeatRepeat.png | Mirror Once | Repeat | Repeat |
+| MirrorOnceRepeatClamp.png | Mirror Once | Repeat | Clamp |
+| MirrorOnceRepeatMirror.png | Mirror Once | Repeat | Mirror |
+| MirrorOnceRepeatMirrorOnce.png | Mirror Once | Repeat | Mirror Once |
+| MirrorOnceClampRepeat.png | Mirror Once | Clamp | Repeat |
+| MirrorOnceClampClamp.png | Mirror Once | Clamp | Clamp |
+| MirrorOnceClampMirror.png | Mirror Once | Clamp  | Mirror |
+| MirrorOnceClampMirrorOnce.png | Mirror Once | Clamp | Mirror Once |
+| MirrorOnceMirrorRepeat.png | Mirror Once | Mirror | Repeat |
+| MirrorOnceMirrorClamp.png | Mirror Once | Mirror | Clamp |
+| MirrorOnceMirrorMirror.png | Mirror Once | Mirror | Mirror |
+| MirrorOnceMirrorMirrorOnce.png | Mirror Once | Mirror | Mirror Once |
+| MirrorOnceMirrorOnceRepeat.png | Mirror Once | Mirror Once | Repeat |
+| MirrorOnceMirrorOnceClamp.png | Mirror Once | Mirror Once | Clamp |
+| MirrorOnceMirrorOnceMirror.png | Mirror Once | Mirror Once | Mirror |
+| MirrorOnceMirrorOnceMirrorOnce.png | Mirror Once | Mirror Once | Mirror Once |
+
+Cartesian product of (Repeat,Clamp,Mirror,MirrorOnce) for each (U,V,W). (there might be typo I swear.)
+
+You can utilize these special names via assigning in values.json or csv notation.
