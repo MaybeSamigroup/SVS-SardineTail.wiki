@@ -363,56 +363,56 @@ Converted package may contain conflicted mod identity. In such case, adjustment 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | NormalData | StateType | Coordinate | NotBra | NoShake | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | MainTex03AB | MainTex03 | ColorMask03AB | ColorMask03Tex | PaintMaskAB | PaintMask | NipHide | KokanHide | HalfUndress | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text | Store | Image | Text | Text | Text |
-| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/3 | 0/1/3 |
+| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/3 | 0/1/3 |
 
 ### co_bot
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | Coordinate | HideShorts | NoShake | SkirtType | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | MainTex03AB | MainTex03 | ColorMask03AB | ColorMask03Tex | PaintMaskAB | PaintMask | KokanHide | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Store | Image | Text | Text | Text |
-| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 1 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2 | 0/3 | 0/1/2/3 |
+| Default | - | 4 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 1 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2 | 0/3 | 0/1/2/3 |
 
 ### co_bra
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | NormalData | StateType | Coordinate | MabUV | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | PaintMaskAB | PaintMask | NipHide | KokanHide | HalfUndress | ThumbAB | ThumbTex | Image | Attribute | Detail | Sort |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text | Store | Image | Text | Text | Text | Text |
-| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/3 | 0/1/2/3 | 0 |
+| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 0 | 0 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | 0 | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/3 | 0/1/2/3 | 0 |
 
 ### co_shorts
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | Sex | OverTopMaskAB | OverTopMask | OverBotMaskAB | OverBotMask | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | PaintMaskAB | PaintMask | KokanHide | ThumbAB | ThumbTex | Image | Attribute | Detail | Sort |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Store | Image | Text | Text | Text | Text |
-| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/3 | 0/1/2/3/4 | 5 |
+| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 1 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/3 | 0/1/2/3/4 | 5 |
 
 ### co_gloves
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | NailHide | Sex | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | PaintMaskAB | PaintMask | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 1 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 1 | 3 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
 
 ### co_panst
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | Sex | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | PaintMaskAB | PaintMask | KokanHide | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 | sardinetail.unity3d | thumb_na | 99 | 99 | 0/1/2/3 |
+| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 3 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 | sardinetail.unity3d | thumb_na | 99 | 99 | 0/1/2/3 |
 
 ### co_socks
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | SocksDent | Sex | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | DentTexAB | DentTex | PaintMaskAB | PaintMask | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 0 | 3 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/5/6 | 0/1/2/3 |
+| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 0 | 3 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/5/6 | 0/1/2/3 |
 
 ### co_shoes
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | StateType | ShoesType | Sex | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | MainTex02AB | MainTex02 | ColorMask02AB | ColorMask02Tex | PaintMaskAB | PaintMask | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 1 | 1 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4 | 0 | 0/1/2/3 |
+| Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 1 | 1 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4 | 0 | 0/1/2/3 |
 
 ### ao_hair
 
@@ -672,107 +672,6 @@ Converted package may contain conflicted mod identity. In such case, adjustment 
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
 | Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
-
-# AdvancedTopic: Texture wrap mode of png texture
-
-Texture wrap mode of packaged png images are determined by its name and path.
-
-ThumbTex.png will be wrap mode of U:Clamp, V:Clamp, W:Clamp wherever it ware.
-
-Others are determined by its first path; basically category name.
-
-Textures contained under these directories will be wrap mode of U:Repeat, V:Repeat, W:Repeat;
-
- * bo_body
- * bo_head
- * co_bot
- * co_bra
- * co_gloves
- * co_panst
- * co_shoes
- * co_shorts
- * co_socks
- * co_tops
- * mt_body_detail
- * mt_eyeshadow
- * mt_face_detail
- * mt_sunburn
- * mt_pattern
-
-Others will be wrap mode of U:Clamp, V:Clamp, W:Clamp.
-
-And like ThumbTex.png, there are special names for specific wrap modes.
-
-| Name | Wrap Mode(U) | Wrap Mode(V) | Wrap Mode(W) |
-| - | - | - | - |
-| RepeatRepeatRepeat.png | Repeat | Repeat | Repeat |
-| RepeatRepeatClamp.png | Repeat | Repeat | Clamp |
-| RepeatRepeatMirror.png | Repeat | Repeat | Mirror |
-| RepeatRepeatMirrorOnce.png | Repeat | Repeat | Mirror Once |
-| RepeatClampRepeat.png | Repeat | Clamp | Repeat |
-| RepeatClampClamp.png | Repeat | Clamp | Clamp |
-| RepeatClampMirror.png | Repeat | Clamp  | Mirror |
-| RepeatClampMirrorOnce.png | Repeat | Clamp | Mirror Once |
-| RepeatMirrorRepeat.png | Repeat | Mirror | Repeat |
-| RepeatMirrorClamp.png | Repeat | Mirror | Clamp |
-| RepeatMirrorMirror.png | Repeat | Mirror | Mirror |
-| RepeatMirrorMirrorOnce.png | Repeat | Mirror | Mirror Once |
-| RepeatMirrorOnceRepeat.png | Repeat | Mirror Once | Repeat |
-| RepeatMirrorOnceClamp.png | Repeat | Mirror Once | Clamp |
-| RepeatMirrorOnceMirror.png | Repeat | Mirror Once | Mirror |
-| RepeatMirrorOnceMirrorOnce.png | Repeat | Mirror Once | Mirror Once |
-| ClampRepeatRepeat.png | Clamp | Repeat | Repeat |
-| ClampRepeatClamp.png | Clamp | Repeat | Clamp |
-| ClampRepeatMirror.png | Clamp | Repeat | Mirror |
-| ClampRepeatMirrorOnce.png | Clamp | Repeat | Mirror Once |
-| ClampClampRepeat.png | Clamp | Clamp | Repeat |
-| ClampClampClamp.png | Clamp  | Clamp | Clamp |
-| ClampClampMirror.png | Clamp | Clamp  | Mirror |
-| ClampClampMirrorOnce.png | Clamp | Clamp | Mirror Once |
-| ClampMirrorRepeat.png | Clamp | Mirror | Repeat |
-| ClampMirrorClamp.png | Clamp | Mirror | Clamp |
-| ClampMirrorMirror.png | Clamp | Mirror | Mirror |
-| ClampMirrorMirrorOnce.png | Clamp | Mirror | Mirror Once |
-| ClampMirrorOnceRepeat.png | Clamp | Mirror Once | Repeat |
-| ClampMirrorOnceClamp.png | Clamp  | Mirror Once | Clamp |
-| ClampMirrorOnceMirror.png | Clamp | Mirror Once | Mirror |
-| ClampMirrorOnceMirrorOnce.png | Clamp | Mirror Once | Mirror Once |
-| MirrorRepeatRepeat.png | Mirror | Repeat | Repeat |
-| MirrorRepeatClamp.png | Mirror | Repeat | Clamp |
-| MirrorRepeatMirror.png | Mirror | Repeat | Mirror |
-| MirrorRepeatMirrorOnce.png | Mirror | Repeat | Mirror Once |
-| MirrorClampRepeat.png | Mirror | Clamp | Repeat |
-| MirrorClampClamp.png | Mirror | Clamp | Clamp |
-| MirrorClampMirror.png | Mirror | Clamp  | Mirror |
-| MirrorClampMirrorOnce.png | Mirror | Clamp | Mirror Once |
-| MirrorMirrorRepeat.png | Mirror | Mirror | Repeat |
-| MirrorMirrorClamp.png | Mirror | Mirror | Clamp |
-| MirrorMirrorMirror.png | Mirror | Mirror | Mirror |
-| MirrorMirrorMirrorOnce.png | Mirror | Mirror | Mirror Once |
-| MirrorMirrorOnceRepeat.png | Mirror | Mirror Once | Repeat |
-| MirrorMirrorOnceClamp.png | Mirror | Mirror Once | Clamp |
-| MirrorMirrorOnceMirror.png | Mirror | Mirror Once | Mirror |
-| MirrorMirrorOnceMirrorOnce.png | Mirror | Mirror Once | Mirror Once |
-| MirrorOnceRepeatRepeat.png | Mirror Once | Repeat | Repeat |
-| MirrorOnceRepeatClamp.png | Mirror Once | Repeat | Clamp |
-| MirrorOnceRepeatMirror.png | Mirror Once | Repeat | Mirror |
-| MirrorOnceRepeatMirrorOnce.png | Mirror Once | Repeat | Mirror Once |
-| MirrorOnceClampRepeat.png | Mirror Once | Clamp | Repeat |
-| MirrorOnceClampClamp.png | Mirror Once | Clamp | Clamp |
-| MirrorOnceClampMirror.png | Mirror Once | Clamp  | Mirror |
-| MirrorOnceClampMirrorOnce.png | Mirror Once | Clamp | Mirror Once |
-| MirrorOnceMirrorRepeat.png | Mirror Once | Mirror | Repeat |
-| MirrorOnceMirrorClamp.png | Mirror Once | Mirror | Clamp |
-| MirrorOnceMirrorMirror.png | Mirror Once | Mirror | Mirror |
-| MirrorOnceMirrorMirrorOnce.png | Mirror Once | Mirror | Mirror Once |
-| MirrorOnceMirrorOnceRepeat.png | Mirror Once | Mirror Once | Repeat |
-| MirrorOnceMirrorOnceClamp.png | Mirror Once | Mirror Once | Clamp |
-| MirrorOnceMirrorOnceMirror.png | Mirror Once | Mirror Once | Mirror |
-| MirrorOnceMirrorOnceMirrorOnce.png | Mirror Once | Mirror Once | Mirror Once |
-
-Cartesian product of (Repeat,Clamp,Mirror,MirrorOnce) for each (U,V,W). (there might be typo I swear.)
-
-You can utilize these special names via assigning in values.json or csv notation.
 
 # AdvancedTopic: Texture wrap mode of png texture
 
