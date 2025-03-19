@@ -287,6 +287,12 @@ By default, packages are generated in csv notation style.
 
 If you want to structured one, check ```Convert hardmod into structured form``` in configuration.
 
+Same asset bundle can't loaded twice, so generated package can't coexists with hardmod, because they shares common asset bundle; 
+
+SardineHead will try to generate valid `hardmig.json`, but if there are id conflict, only definition for first found one will be generated.
+
+Converted package may contain conflicted mod identity. In such case, adjustment by hand is required.
+
 ## Category directory and predefined defaults
 
 ### bodypaint_layout
