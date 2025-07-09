@@ -76,23 +76,6 @@ valid package may contains followings;
  * `hardmig.json`: only in root of package
  * `softmig.json`: only in root of package
 
-### Prohibited content of package
-
-SardineTail's resource redirection is triggered by special named asset bundle, then asset bundles with following names **MUST NOT** contained in package.
-
- * sardinetail.unity3d
- * chara/body/body_00.unity3d
- * chara/body/bo_body_000_00.unity3d
- * list/customshape.unity3d
-
-Asset bundle name under this context **IS NOT** actual file name, but AssetBundle type's name property.
-
-As particular example, this one.
-
-![image](https://github.com/user-attachments/assets/2be5c598-e412-4ac3-b084-1d28c3719988)
-
-Refer [Pitfalls](wiki/Pitfalls) for detailed reason.
-
 ## Structure of package
 
 Unlike hard mod or beloved Sideloader's zipmod,
