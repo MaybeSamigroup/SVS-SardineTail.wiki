@@ -92,6 +92,11 @@ Each directory name represents `ChaListDefine.CategoryNo`, aka first line of \*.
 
 SardineTail is look in to sub directories of each categorry directory until all required (default value is not predefined) keys are assined.
 
+### Compression (2.0.0 and later)
+
+Just like Sideloader's zipmod, asset bundles in SardinTail's Packages (.stp) should be zipped without compression to be able to stream directly.
+If not, whole asset bundle will be loaded in to memory, resulting in long load time and heavy ram usage.
+
 ## Value representation
 
 Each value representation is different from it's `Type` in [Category definition](#Category-directory-and-predefined-defaults) section.
