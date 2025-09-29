@@ -10,7 +10,7 @@ in GameRoot.
 
 Development package is directories under 
 
-`UserData/plugin/SamabakeScramble.SardineTail/packages`
+`UserData/plugin/SardineTail/packages`
 
 and works as if packaged in zip archive.
 
@@ -30,7 +30,7 @@ If there are multiple, same latest version of a package like these;
 
 * sardines/sample-1.0.0.stp
 * sardines/subdir/sample-1.0.0.stp
-* UserData/plugin/SamabakeScramble.SardineTail/packages/sample-1.0.0
+* UserData/plugin/SardineTail/packages/sample-1.0.0
 
 one of but unpredictable will be loaded.
 
@@ -302,7 +302,7 @@ It will take several minutes, depend on your hardmod quantity, and when title sh
 
 Converted packages are generated in:
 
-`UserData/plugin/SamabakeScramble.SardineTail/hardmods`
+`UserData/plugin/SardineTail/hardmods`
 
 Asset bundles are grouped by its minimal dependent set and packages are named after its not containing `thumbs` minimal named asset bundle.
 
