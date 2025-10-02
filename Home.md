@@ -316,21 +316,32 @@ SardineTail will try to generate valid `hardmig.json`, but if there are id confl
 
 Converted package may contain conflicted mod identity. In such case, adjustment by hand is required.
 
-## Category directory and predefined defaults
+# Category directory and predefined defaults
 
-### bodypaint_layout
+## Face1
 
-| Name | - | Kind | Name | PosX | PosY | Rot | Scale | CenterX | MoveX | CenterY | MoveY | CenterScale | AddScale | ThumbAB | ThumbTex |
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Name | Text | Text | Text | Text | Text | Text | Text | Text | Text | Text | Store | Image |
-| Default | - | 0 |  |  |  | 0 | -4 | 0 | 0 | 0 | 0 | -4 | 4.5 | sardinetail.unity3d | thumb_na |
+<img width="376" height="456" alt="Figure1-1" src="https://github.com/user-attachments/assets/28edbcf7-162c-46b5-947b-c2074deb1c0d" />
 
-### facepaint_layout
+### bo_head
 
-| Name | - | Kind | Name | PosX | PosY | Rot | Scale | CenterX | MoveX | CenterY | MoveY | CenterScale | AddScale | ThumbAB | ThumbTex |
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Name | Text | Text | Text | Text | Text | Text | Text | Text | Text | Text | Store | Image |
-| Default | - | 0 |  |  |  | 0 | -2.5 | 0 | 0 | 0 | 0 | -2.5 | 3 | sardinetail.unity3d | thumb_na |
+| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | ThumbAB | ThumbTex | Preset |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Text | Store | Asset | Store | Asset | Store | Image | Store | Image | Store | Image | Text |
+| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na |  |
+
+### mt_face_detail
+
+| Name | - | Kind | Possess | Name | MainAB | NormallMapDetail | LineMask | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d | 0 |  | sardinetail.unity3d | thumb_na | 99 | 99 | 99 |
+
+### mt_mole
+
+| Name | - | Kind | Possess | Name | MainAB | MoleTex | ThumbAB | ThumbTex | MoleLayoutID | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0 | 99 | 0 | 0 |
 
 ### mole_layout
 
@@ -339,19 +350,227 @@ Converted package may contain conflicted mod identity. In such case, adjustment 
 | Type | - | Text | Name | Text | Text | Text | Text | Text | Text | Text | Text | Text | Text | Store | Image |
 | Default | - | 0 |  |  |  | 0 | -0.8 | 0 | 0 | 0 | 0 | -0.8 | 1 | sardinetail.unity3d | thumb_na |
 
-### bo_body
+## Face2
 
-| Name | - | Kind | Possess | Name | Sex | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex |
+<img width="380" height="308" alt="Figure1-2" src="https://github.com/user-attachments/assets/cdf52b6f-f03d-4cae-8ded-916fbc8ee45d" />
+
+### mt_eyebrow
+
+| Name | - | Kind | Possess | Name | MainAB | EyebrowTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+## Face3
+
+<img width="374" height="662" alt="Figure1-3" src="https://github.com/user-attachments/assets/1097587f-5f7e-4c77-aaf5-ff4b1311e21b" />
+
+### mt_eyeline_up
+
+| Name | - | Kind | Possess | Name | MainAB | EyelineUpTex | EyelineShadowTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
 | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Text | Text | Store | Asset | Store | Asset | Store | Image |
-| Default | - | 0 | 1 |  | 3 | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  |
+| Type | - | Text | Text | Name | Store | Image | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
 
-### bo_head
+### mt_eyeline_down
 
-| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex | ColorMaskAB | ColorMaskTex | ThumbAB | ThumbTex | Preset |
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Text | Store | Asset | Store | Asset | Store | Image | Store | Image | Store | Image | Text |
-| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na |  |
+| Name | - | Kind | Possess | Name | MainAB | EyelineDownTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### mt_eyelid
+
+| Name | - | Kind | Possess | Name | MainAB | EyelidTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### mt_eye_white
+
+| Name | - | Kind | Possess | Name | MainAB | EyeWhiteTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+## Face4
+
+<img width="383" height="880" alt="Figure1-4" src="https://github.com/user-attachments/assets/31346f86-776c-4ea7-a556-a367fad26ee8" />
+
+### mt_eye
+
+| Name | - | Kind | Possess | Name | MainAB | EyeTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### mt_eyepipil
+
+| Name | - | Kind | Possess | Name | MainAB | EyepipilTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### mt_eye_gradation
+
+| Name | - | Kind | Possess | Name | ColorMaskAB | ColorMaskTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/1/2/3/4/5 | 0 | 0 |
+
+### mt_eye_hi_up
+
+| Name | - | Kind | Possess | Name | MainAB | EyeHiUpTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+## Face5
+
+<img width="381" height="334" alt="Figure1-5" src="https://github.com/user-attachments/assets/ec2d5b90-241b-4507-9a5c-cfa42d7e6731" />
+
+### mt_nose
+
+| Name | - | Kind | Possess | Name | MainAB | NoseTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/4/5 | 0 | 0 |
+
+### mt_lip
+
+| Name | - | Kind | Possess | Name | MainAB | LipTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 1/2/3/4/5 | 2/3 | 0 |
+
+## Face6
+
+Treated as a part of coordinate.
+
+<img width="382" height="826" alt="Figure1-6" src="https://github.com/user-attachments/assets/adfd460e-2fee-420f-8ee7-16d1973b38b4" />
+
+### mt_cheek
+
+| Name | - | Kind | Possess | Name | MainAB | CheekTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 1/2/3/4/5 | 0/1/2 | 0 |
+
+### mt_eyeshadow
+
+| Name | - | Kind | Possess | Name | MainAB | EyeshadowTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 1/2/3/4/5 | 0/1/2 | 0 |
+
+### mt_lipline
+
+| Name | - | Kind | Possess | Name | MainAB | LiplineTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 1/2/3/4 | 0 |
+
+### mt_face_paint
+
+| Name | - | Kind | Possess | Name | MainAB | PaintTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### facepaint_layout
+
+| Name | - | Kind | Name | PosX | PosY | Rot | Scale | CenterX | MoveX | CenterY | MoveY | CenterScale | AddScale | ThumbAB | ThumbTex |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Name | Text | Text | Text | Text | Text | Text | Text | Text | Text | Text | Store | Image |
+| Default | - | 0 |  |  |  | 0 | -2.5 | 0 | 0 | 0 | 0 | -2.5 | 3 | sardinetail.unity3d | thumb_na |
+
+## Body1
+
+<img width="374" height="211" alt="Figure2-1" src="https://github.com/user-attachments/assets/241d67d4-8ba2-4aba-8289-1f88072c2315" />
+
+### mt_nip
+
+| Name | - | Kind | Possess | Name | MainAB | NipTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+## Body2
+
+<img width="373" height="218" alt="Figure2-2" src="https://github.com/user-attachments/assets/03c283d8-b89c-4943-9d74-a26fb3c13f2e" />
+
+### mt_underhair
+
+| Name | - | Kind | Possess | Name | MainAB | UnderhairTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+## Body3
+
+<img width="372" height="264" alt="Figure2-3" src="https://github.com/user-attachments/assets/59687edd-56c2-42b9-882c-3ba9ca009a38" />
+
+### mt_body_detail
+
+| Name | - | Kind | Possess | Name | MainAB | NormallMapDetail | LineMask | Sex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Image | Text | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  |  | 3 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+## Body4
+
+<img width="370" height="213" alt="Figure2-4" src="https://github.com/user-attachments/assets/f92d9b24-ce41-4e33-83d4-e76adf0f6eae" />
+
+### mt_sunburn
+
+| Name | - | Kind | Possess | Name | MainAB | SunburnTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 1 | 0 |
+
+## Body5
+
+Treated as a part of coordinate.
+
+<img width="387" height="578" alt="Figure2-5" src="https://github.com/user-attachments/assets/872198cd-4d8c-4fda-bbc6-e1a63d01fe67" />
+
+### bo_nail
+
+| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Text | Store | Asset | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### bo_nail_leg
+
+| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Text | Store | Asset | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### mt_body_paint
+
+Also used for clothes paint.
+
+| Name | - | Kind | Possess | Name | MainAB | PaintTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
+
+### bodypaint_layout
+
+| Name | - | Kind | Name | PosX | PosY | Rot | Scale | CenterX | MoveX | CenterY | MoveY | CenterScale | AddScale | ThumbAB | ThumbTex |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Name | Text | Text | Text | Text | Text | Text | Text | Text | Text | Text | Store | Image |
+| Default | - | 0 |  |  |  | 0 | -4 | 0 | 0 | 0 | 0 | -4 | 4.5 | sardinetail.unity3d | thumb_na |
+
+## Hair1-4
+
+<img width="377" height="236" alt="Figure3-1" src="https://github.com/user-attachments/assets/06060d86-5613-462f-ad6c-2718c88787ee" />
+
+| Rear | Bangs | Side | Hair Extensions |
+| - | - | - | - |
+| bo_hair_b | bo_hair_F | bo_hair_s | bo_ hair_o |
 
 ### bo_hair_b
 
@@ -380,6 +599,34 @@ Converted package may contain conflicted mod identity. In such case, adjustment 
 | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Store | Image | Text | Text | Text |
 | Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
+
+## Hair5
+
+<img width="379" height="298" alt="Figure3-5" src="https://github.com/user-attachments/assets/69dd7590-a38c-47a6-aa5b-1cb1b6c97285" />
+
+### mt_hairgloss
+
+| Name | - | Kind | Possess | Name | MainTexAB | MainTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
+
+## Clothes
+
+<img width="380" height="702" alt="Figure4-1" src="https://github.com/user-attachments/assets/03c5aa18-d073-443d-8b7d-c6fcbcb6d76a" />
+
+| Top | Bottom | Inner(Upper) | Inner(Lower) | Gloves | Stockings | Socks | Shoes |
+| - | - | - | - | - | - | - | - |
+| co_top| co_bottom | co_bra | co_shorts | co_bloves | co_panst | co_socks | co_shoes |
+
+### mt_pattern
+
+Also used for accessories pattern.
+
+| Name | - | Kind | Possess | Name | MainTexAB | MainTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
+| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0 | 0 | 0 |
 
 ### co_top
 
@@ -436,6 +683,12 @@ Converted package may contain conflicted mod identity. In such case, adjustment 
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Text | Text | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Text | Text |
 | Default | - | 1 | 1 |  | abdata | sardinetail.unity3d |  | 1 | 1 | 1 | sardinetail.unity3d | | sardinetail.unity3d | | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4 | 0 | 0/1/2/3 |
+
+## Accessories
+
+<img width="421" height="651" alt="Figure5-1" src="https://github.com/user-attachments/assets/0f27c7c7-723c-4f7e-bfcf-5e3a51c3fb0d" />
+
+<img width="382" height="618" alt="Figure5-2" src="https://github.com/user-attachments/assets/77ab2303-7e4e-43de-af03-15f1a4fa3e9a" />
 
 ### ao_hair
 
@@ -507,194 +760,28 @@ Converted package may contain conflicted mod identity. In such case, adjustment 
 | Type | - | Text | Text | Name | Text | Store | Asset | Text | Store | Image | Text | Text | Text | Text |
 | Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | a_n_kokan | sardinetail.unity3d | thumb_na | 5 | 99 | 1 | 0 |
 
-### mt_face_detail
-
-| Name | - | Kind | Possess | Name | MainAB | NormallMapDetail | LineMask | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d | 0 |  | sardinetail.unity3d | thumb_na | 99 | 99 | 99 |
-
-### mt_eyeshadow
-
-| Name | - | Kind | Possess | Name | MainAB | EyeshadowTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 1/2/3/4/5 | 0/1/2 | 0 |
-
-### mt_cheek
-
-| Name | - | Kind | Possess | Name | MainAB | CheekTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 1/2/3/4/5 | 0/1/2 | 0 |
-
-### mt_lip
-
-| Name | - | Kind | Possess | Name | MainAB | LipTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 1/2/3/4/5 | 2/3 | 0 |
-
-### mt_lipline
-
-| Name | - | Kind | Possess | Name | MainAB | LiplineTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 1/2/3/4 | 0 |
-
-### mt_face_paint
-
-| Name | - | Kind | Possess | Name | MainAB | PaintTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eyebrow
-
-| Name | - | Kind | Possess | Name | MainAB | EyebrowTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eye_white
-
-| Name | - | Kind | Possess | Name | MainAB | EyeWhiteTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eye
-
-| Name | - | Kind | Possess | Name | MainAB | EyeTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eye_gradation
-
-| Name | - | Kind | Possess | Name | ColorMaskAB | ColorMaskTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/1/2/3/4/5 | 0 | 0 |
-
-### mt_eye_hi_up
-
-| Name | - | Kind | Possess | Name | MainAB | EyeHiUpTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eyeline_up
-
-| Name | - | Kind | Possess | Name | MainAB | EyelineUpTex | EyelineShadowTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | 0 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eyeline_down
-
-| Name | - | Kind | Possess | Name | MainAB | EyelineDownTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_nose
-
-| Name | - | Kind | Possess | Name | MainAB | NoseTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/4/5 | 0 | 0 |
-
-### mt_mole
-
-| Name | - | Kind | Possess | Name | MainAB | MoleTex | ThumbAB | ThumbTex | MoleLayoutID | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0 | 99 | 0 | 0 |
-
-### mt_eyepipil
-
-| Name | - | Kind | Possess | Name | MainAB | EyepipilTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_eyelid
-
-| Name | - | Kind | Possess | Name | MainAB | EyelidTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_body_detail
-
-| Name | - | Kind | Possess | Name | MainAB | NormallMapDetail | LineMask | Sex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Image | Text | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  |  | 3 | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_body_paint
-
-| Name | - | Kind | Possess | Name | MainAB | PaintTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_sunburn
-
-| Name | - | Kind | Possess | Name | MainAB | SunburnTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 1 | 0 |
-
-### mt_nip
-
-| Name | - | Kind | Possess | Name | MainAB | NipTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_underhair
-
-| Name | - | Kind | Possess | Name | MainAB | UnderhairTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### bo_nail
-
-| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Text | Store | Asset | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### bo_nail_leg
-
-| Name | - | Kind | Possess | Name | MainManifest | MainAB | MainData | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Text | Store | Asset | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | abdata | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0 | 0 |
-
-### mt_pattern
-
-| Name | - | Kind | Possess | Name | MainTexAB | MainTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0 | 0 | 0 |
+## Others
 
 ### mt_ramp
+
+<img width="471" height="482" alt="Figure6-1" src="https://github.com/user-attachments/assets/70a7e03a-f4a1-4881-93a7-1bd116fa339e" />
 
 | Name | - | Kind | Possess | Name | MainManifest | MainAB | MainTexAB | MainTex | MainTex02AB | MainTex02 | MainTex03AB | MainTex03 | ColorMaskAB | ColorMaskTex | ColorMask02AB | ColorMask02Tex | LampTexAB | LampTex | ThumbAB | ThumbTex |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Type | - | Text | Text | Name | Text | Store | Store | Image | Store | Image | Store | Image | Store | Image | Store | Image | Text | Image | Store | Image |
 | Default | - | 0 | 1 |  | abdata | sardinetail.unity3d | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | sardinetail.unity3d | 0 | 0 |  | sardinetail.unity3d | thumb_na |
 
-### mt_hairgloss
+### bo_body
 
-| Name | - | Kind | Possess | Name | MainTexAB | MainTex | ThumbAB | ThumbTex | Image | Attribute | Detail |
-| - | - | - | - | - | - | - | - | - | - | - | - |
-| Type | - | Text | Text | Name | Store | Image | Store | Image | Text | Text | Text |
-| Default | - | 0 | 1 |  | sardinetail.unity3d |  | sardinetail.unity3d | thumb_na | 0/1/2/3/4/5 | 0/1/2/3/4/5 | 0/1/2/3/4/5 |
+<img width="481" height="327" alt="Figure7-1" src="https://github.com/user-attachments/assets/cfe3c340-badd-47dc-9da9-3942c6c45dfd" />
+
+| Name | - | Kind | Possess | Name | Sex | MainManifest | MainAB | MainData | ShapeAnimeAB | ShapeAnime | MainTexAB | MainTex |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Type | - | Text | Text | Name | Text | Text | Store | Asset | Store | Asset | Store | Image |
+| Default | - | 0 | 1 |  | 3 | abdata | sardinetail.unity3d |  | sardinetail.unity3d |  | sardinetail.unity3d |  |
+
+
+
 
 # AdvancedTopic: Texture wrap mode of png texture
 
